@@ -1,8 +1,8 @@
 links to stuff we're learning from/names of books were reading and the important page numbers
 
 ### BASH 03 – Command-line Processing
-This link has some good information about how bash processes command line.
-https://www.linux.org/threads/bash-03-%E2%80%93-command-line-processing.38676/
+* This link has some good information about how bash processes command line. https://www.linux.org/threads/bash-03-%E2%80%93-command-line-processing.38676/
+* The Architecture of bash shell: https://aosabook.org/en/v1/bash.html
 
 ### Lexing and parsing
 Advance lexing guide in Java, but it's probably applicable in C
