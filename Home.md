@@ -10,3 +10,6 @@ https://craftinginterpreters.com/scanning.html
 
 ### Minishell Big Picture
 https://whimsical.com/minishell-architecture-big-picture-7b9N8PL3qHrddbs977mQ2J
+
+### Abstract Syntax Tree
+We're probably not gonna implement this but interesting reading nevertheless https://www.twilio.com/en-us/blog/developers/tutorials/building-blocks/abstract-syntax-trees 
