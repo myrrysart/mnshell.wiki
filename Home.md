@@ -41,3 +41,6 @@ https://www.youtube.com/watch?v=6xbLgZpOBi8
 
 ### heredoc
 https://ostechnix.com/bash-heredoc-tutorial/
+
+### memory arena
+[own page](https://pbr-book.org/3ed-2018/Utilities/Memory_Management)
