@@ -19,3 +19,11 @@ We're probably not gonna implement this but interesting reading nevertheless htt
 
 ### testing
 * Noels test cases https://docs.google.com/document/d/1s4wMZveKFOlRsZxNinlzhRAKeUIjM6l2Ze_XBC2Ge2k/edit?pli=1&tab=t.0
+
+
+### readline
+https://tiswww.case.edu/php/chet/readline/readline.html
+https://eli.thegreenplace.net/2016/basics-of-using-the-readline-library/
+
+### repl
+* hardcoding an input prompt https://viewsourcecode.org/snaptoken/kilo/02.enteringRawMode.html
