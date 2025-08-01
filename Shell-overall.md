@@ -6,3 +6,6 @@ https://www.cs.purdue.edu/homes/grr/SystemsProgrammingBook/Book/Chapter5-Writing
 
 https://brennan.io/2015/01/16/write-a-shell-in-c/
 
+https://www.youtube.com/watch?v=ubt-UjcQUYg
+
+https://www.youtube.com/watch?v=ZjzMdsTWF0U
