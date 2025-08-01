@@ -4,6 +4,7 @@ links to stuff we're learning from/names of books were reading and the important
 * This link has some good information about how bash processes command line. https://www.linux.org/threads/bash-03-%E2%80%93-command-line-processing.38676/
 * The Architecture of bash shell: https://aosabook.org/en/v1/bash.html
 * More shell syntax https://pubs.opengroup.org/onlinepubs/009604499/utilities/xcu_chap02.html
+* gnu on bash https://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html#What-is-Bash_003f
 
 ### Lexing and parsing
 Advance lexing guide in Java, but it's probably applicable in C
