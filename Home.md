@@ -11,7 +11,7 @@ Advance lexing guide in Java, but it's probably applicable in C
 https://craftinginterpreters.com/scanning.html
 
 ### Minishell Big Picture
-https://whimsical.com/minishell-architecture-big-picture-7b9N8PL3qHrddbs977mQ2J
+[Shell overall](https://github.com/myrrysart/mnshell/wiki/Shell-overall)
 
 ### Abstract Syntax Tree
 We're probably not gonna implement this but interesting reading nevertheless https://www.twilio.com/en-us/blog/developers/tutorials/building-blocks/abstract-syntax-trees 
