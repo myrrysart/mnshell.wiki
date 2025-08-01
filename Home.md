@@ -15,3 +15,7 @@ https://craftinginterpreters.com/scanning.html
 
 ### Abstract Syntax Tree
 We're probably not gonna implement this but interesting reading nevertheless https://www.twilio.com/en-us/blog/developers/tutorials/building-blocks/abstract-syntax-trees 
+
+
+### testing
+* Noels test cases https://docs.google.com/document/d/1s4wMZveKFOlRsZxNinlzhRAKeUIjM6l2Ze_XBC2Ge2k/edit?pli=1&tab=t.0
