@@ -44,3 +44,7 @@ https://ostechnix.com/bash-heredoc-tutorial/
 
 ### memory arena
 [own page](https://github.com/myrrysart/mnshell/wiki/memory-arena)
+
+
+some very advanced stuff
+https://nullprogram.com/tags/c/
