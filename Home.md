@@ -11,6 +11,8 @@ links to stuff we're learning from/names of books were reading and the important
 Advance lexing guide in Java, but it's probably applicable in C
 https://craftinginterpreters.com/scanning.html
 
+### jump table https://stackoverflow.com/questions/9932212/jump-table-examples-in-c
+
 ### Minishell Big Picture
 [Shell overall](https://github.com/myrrysart/mnshell/wiki/Shell-overall)
 
