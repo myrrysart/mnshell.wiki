@@ -1,6 +1,6 @@
 ### command line limitations
 
-
+```bash
 mnshell-worktrees/env_tests [ cat /usr/include/linux/binfmts.h                                                                                                                                                                                                                    env_tests ] 11:01 AM
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
 #ifndef _LINUX_BINFMTS_H
@@ -31,4 +31,6 @@ mnshell-worktrees/env_tests [ getconf PAGE_SIZE                                 
 4096
 mnshell-worktrees/env_tests [ echo "4096 * 32" | bc                                                                                                                                                                                                                               env_tests ] 11:05 AM
 131072
-mnshell-worktrees/env_tests [                                  
+mnshell-worktrees/env_tests [
+```
+                                  
