@@ -11,3 +11,11 @@ bash: f3: Permission denied
 test3
 bash: f2: Permission denied
 ```
+
+
+```
+~ [ bash                                                                                                                                                                                                                                                                                     ] 6:33 PM
+jyniemit@c2r6p1:~$ cat |
+> fhdjheks
+fhdjheks: command not found
+```
