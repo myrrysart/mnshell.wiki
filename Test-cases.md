@@ -12,7 +12,7 @@ test3
 bash: f2: Permission denied
 ```
 
-
+The idea here is that cat will open a prompt with a pipe, I say this should be a syntax  error
 ```
 ~ [ bash                                                                                                                                                                                                                                                                                     ] 6:33 PM
 jyniemit@c2r6p1:~$ cat |
