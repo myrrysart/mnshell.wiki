@@ -19,3 +19,6 @@ jyniemit@c2r6p1:~$ cat |
 > fhdjheks
 fhdjheks: command not found
 ```
+```bash
+cat <<eof >M | wc -c
+```
