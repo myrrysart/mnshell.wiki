@@ -21,4 +21,5 @@ fhdjheks: command not found
 ```
 ```bash
 cat <<eof >M | wc -c
+echo hi | cat<<e | adskfj
 ```
